@@ -1,0 +1,134 @@
+.sidebar {
+  background-color: #313131;
+}
+html,
+body {
+  background-color: #000000;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+footer,
+nav {
+  background-color: #000000;
+}
+a:link,
+a:visited,
+a:active {
+  text-decoration: none;
+  color: #ffffff;
+}
+a:hover {
+  text-decoration: none;
+  color: #7f7f7f;
+}
+.accordion {
+  background-color: #eee;
+  color: #444;
+}
+.accordion-item {
+  background-color: #151515;
+  color: #ffffff;
+}
+footer {
+  display: flex;
+  color: aliceblue;
+  padding: 2px;
+  width: 100%;
+  height: 45px;
+  justify-content: center;
+  align-items: center;
+}
+footer > p {
+  margin: 0 !important;
+  padding: 0;
+}
+.carousel {
+  width: 100%;
+  height: 100%;
+}
+.carousel-item {
+  position: relative;
+}
+.carousel-title {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.carousel-title > h1 {
+  font-size: calc(3rem-1vw);
+}
+.carousel-title > p {
+  font-size: calc(1.2rem-1vw);
+}
+.carousel img {
+  object-fit: cover;
+  height: 100vh;
+  width: 100%;
+  object-position: center;
+}
+.btn-close {
+  color: white;
+}
+.text-card {
+  background-color: white;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px rgba(210, 210, 210, 0.6);
+}
+.steam,
+.quest {
+  padding: 10px;
+}
+.vrchat {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+}
+.text-description {
+  padding: 15px;
+}
+.downloadbtns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.downloadbtns > a > img {
+  width: 200px;
+  height: auto;
+}
+
+@media screen and (min-width: 300px) {
+  .footer-fixed {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1030;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .text-description {
+    padding: 0px;
+  }
+  .information-container {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .vrchat {
+    width: 50vw;
+    height: 100vh;
+  }
+  downloadbtns > a > img {
+    width: 200px;
+    height: auto;
+  }
+  .steam,
+  .quest {
+    width: 300px !important;
+  }
+}
